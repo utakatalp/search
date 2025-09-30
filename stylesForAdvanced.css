@@ -1,0 +1,40 @@
+.topnav{
+    float: right;
+    padding: 30px;
+    font-size: 20px;
+    margin-top: 0px;
+}
+form{
+    text-align: left;
+    padding-left: 80px;
+}
+input{
+    border-radius: 1px;
+    margin: 5px;
+    float: right;
+    font-size: large;
+}
+div{
+    margin-top: 20px;
+    font-size: x-large;
+}
+.container{
+    padding-left: 50px;
+}
+.title{
+    border-bottom: 1px solid black;
+}
+h1{
+    font-size: xx-large;
+    padding-left: 30px;
+    padding-bottom: 10px;
+    padding-top: 20px;
+    color: red;
+}
+input[type="submit"]{
+    background-color: rgb(8, 125, 227);
+    color: white;
+    width: 170px;
+    height: 30px;
+    margin-top: 20px;
+}

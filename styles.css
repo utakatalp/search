@@ -1,0 +1,36 @@
+
+form{
+    text-align: center;
+    padding-top: 200px;
+}
+input{
+    border-radius: 20px;
+}
+input[type="text"]{
+    width: 500px;
+    height: 30px;
+    font-size: 20px;
+}
+input[type="submit"]{
+    margin-top: 20px;
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    background-color: aliceblue;
+}
+h1{
+    text-align: center;
+}
+.container{
+    text-align: center;
+    padding-top: 100px;
+}
+.topnav{
+    float: right;
+    padding: 30px;
+
+}
+.topnav a{
+    font-size: 20px;
+}
+

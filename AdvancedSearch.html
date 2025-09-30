@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Search</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="stylesForAdvanced.css">
+    </head>
+    <body>
+        <div class="topnav">
+            <a href="ImageSearch.html">Image Search</a>
+            <a href="index.html">General Search</a>
+        </div>
+        <img src="google-logo.png" alt="Logo" width="250" height="100" style="padding: 20px;"><br>
+
+        <h1 class="title">Advanced Search</h3>
+        <div class="container">
+            <h3 style="padding-top: 50px;">Find pages with...</h3>
+            <form action="https://google.com/search" style="width: 600px;">
+                <div>
+                    all these words:
+                    <input type="text" name="as_q">
+                </div>
+                <div>
+                    this exact word or phrase:
+                    <input type="text" name="as_epq">
+                </div>
+                <div>
+                    any of these words:
+                    <input type="text" name="as_oq">
+                </div>
+                <div>
+                    none of these words:
+                    <input type="text" name="as_eq">
+                </div>
+                <div>
+                    <input type="submit" value="Advanced Search" >
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
